@@ -108,8 +108,8 @@ static volatile int hv = 0;
 // Trage hier das WLAN deines Routers ein: Der ESP32 verbindet sich dann als Client damit, das Handy bleibt im
 // Heim-WLAN (mit Internet) und die App findet den ESP32 per UDP-Broadcast (Port 5001).
 // Leer lassen oder Verbindung scheitert (12 s) = wie bisher eigenes WLAN "ESP32-VGA" (ohne Internet am Handy).
-static const char*    HOME_SSID = "";
-static const char*    HOME_PASS = "";
+static const char*    HOME_SSID = "EasyBox-280186";
+static const char*    HOME_PASS = "QKKFcNrmdzMmLSkU";
 
 static const char*    AP_SSID = "ESP32-VGA";
 static const char*    AP_PASS = "vga12345";
